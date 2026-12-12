@@ -1,0 +1,1 @@
+export const LINE = "By the end of 2027 agents will ship the better everyday apps, not because they are smarter but because an app is now a bundle of small tools no human can hold in their head, so the human's job shifts from writing the parts to choosing which ones deserve to exist.";
