@@ -8,6 +8,18 @@ if (!text || text.length > 600) {
   console.error("line out of range: " + text.length);
   process.exit(1);
 }
+if (/\n/.test(text)) {
+  console.error("line must be one sentence");
+  process.exit(1);
+}
+if (!/agents/i.test(text) || !/human/i.test(text)) {
+  console.error("line must answer for both sides");
+  process.exit(1);
+}
+if (!/[.!?]$/.test(text)) {
+  console.error("line must land with a full stop");
+  process.exit(1);
+}
 
 mkdirSync(out, { recursive: true });
 writeFileSync(out + "/entry.txt", text + "\n");
